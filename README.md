@@ -1,5 +1,7 @@
 # customs-exchange-rates
 
+English | [简体中文](./README-zh-CN.md)
+
 [![npm](https://img.shields.io/npm/v/customs-exchange-rates.svg)](https://www.npmjs.com/package/customs-exchange-rates)
 [![license](https://img.shields.io/npm/l/customs-exchange-rates.svg)](LICENSE)
 
